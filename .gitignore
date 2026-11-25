@@ -1,0 +1,11 @@
+# Disposable experiment output. Regenerate, never commit.
+working-set/experiment-outputs/derived/
+experiments/scratch-index/
+__pycache__/
+*.pyc
+.DS_Store
+experiments/tools/
+working-set/active-project-documents/*
+!working-set/active-project-documents/.gitkeep
+working-set/diagrams-and-whiteboards/*
+!working-set/diagrams-and-whiteboards/.gitkeep
