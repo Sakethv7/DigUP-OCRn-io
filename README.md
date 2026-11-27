@@ -2,11 +2,13 @@
 
 A frozen, pre-registered test of one question: does local OCR preprocessing (LiteParse with Tesseract or OCRia-nano) help DigUp, a Mac app that searches your own files by meaning, find pages it misses?
 
-## Result (v1, 2026-11-25)
+## Result (v1, 2026-11-25, corrected 2026-11-27)
 
-DigUp alone found the right page for 9 of 10 questions. The one miss was a dense table in a public paper. Both engines kept every number on that page and both broke the table structure. Neither fixed the miss. The decision is to reject this preprocessing for PDFs with a text layer and dense tables. One failing document means this is a case study, not a benchmark. Benefit on real scans is untested.
+DigUp alone ranked the expected page or file in its top three for 9 of 10 questions. Only rank was scored. The frozen rule also required the expected evidence in the result, and that was not checked. The one miss was a dense table in a public paper, and neither engine changed its rank. One AI assistant review of that page found that both outputs broke the table structure. No person reviewed any page. My decision is to reject this preprocessing for PDFs with a text layer and dense tables. One failing document means this is a case study, not a benchmark. Benefit on real scans is untested.
 
-Start with `docs/plumbing-result.md`, `experiments/protocol.md` and `experiments/runs/REVIEW-q02.md`. The design docs are `docs/architecture.md`, `docs/adr.md`, `docs/logic_flow.md` and `docs/api.md`.
+An AI coding assistant (Claude) wrote the questions and scripts, ran the stages and did the one review. The earlier version of this page overstated the checks.
+
+Start with `docs/deviations.md`. Then read `experiments/protocol.md`, `experiments/runs/REVIEW-q02.md` and `docs/plumbing-result.md`. The design docs are `docs/architecture.md`, `docs/adr.md`, `docs/logic_flow.md` and `docs/api.md`. The design docs describe the plan. Where they differ from what ran, `docs/deviations.md` is correct.
 
 ## About this copy
 
