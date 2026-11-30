@@ -10,6 +10,8 @@ An AI coding assistant (Claude) wrote the questions and scripts, ran the stages 
 
 Start with `docs/deviations.md`. Then read `experiments/protocol.md`, `experiments/runs/REVIEW-q02.md` and `docs/plumbing-result.md`. The design docs are `docs/architecture.md`, `docs/adr.md`, `docs/logic_flow.md` and `docs/api.md`. The design docs describe the plan. Where they differ from what ran, `docs/deviations.md` is correct.
 
+A [later check on the one miss](docs/later-checks.md), dated 2026-11-30, found that DigUp's default relevance cutoff hid both derived page 6 files. They ranked outside the top ten with the cutoff lowered, so the v1 result does not change.
+
 ## About this copy
 
 This is a clean public copy of a private working repository. It leaves out:
