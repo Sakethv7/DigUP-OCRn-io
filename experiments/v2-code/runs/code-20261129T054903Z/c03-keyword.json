@@ -1,0 +1,62 @@
+[
+ {
+  "rank": 1,
+  "path": "docs/architecture.md",
+  "start_line": 62,
+  "end_line": 81
+ },
+ {
+  "rank": 2,
+  "path": "docs/adr.md",
+  "start_line": 1438,
+  "end_line": 1486
+ },
+ {
+  "rank": 3,
+  "path": "docs/logic_flow.md",
+  "start_line": 244,
+  "end_line": 251
+ },
+ {
+  "rank": 4,
+  "path": "docs/adr.md",
+  "start_line": 162,
+  "end_line": 194
+ },
+ {
+  "rank": 5,
+  "path": "docs/adr.md",
+  "start_line": 1001,
+  "end_line": 1009
+ },
+ {
+  "rank": 6,
+  "path": "docs/adr.md",
+  "start_line": 1497,
+  "end_line": 1512
+ },
+ {
+  "rank": 7,
+  "path": "docs/adr.md",
+  "start_line": 249,
+  "end_line": 284
+ },
+ {
+  "rank": 8,
+  "path": "docs/adr.md",
+  "start_line": 1046,
+  "end_line": 1052
+ },
+ {
+  "rank": 9,
+  "path": "docs/api.md",
+  "start_line": 131,
+  "end_line": 159
+ },
+ {
+  "rank": 10,
+  "path": "docs/api.md",
+  "start_line": 968,
+  "end_line": 989
+ }
+]

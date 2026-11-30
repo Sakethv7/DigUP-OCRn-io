@@ -1,0 +1,197 @@
+[
+ {
+  "cosine": 0.8062393665313721,
+  "excerpt": "\u2026\u00abdefault\u00bb=8000) \u00abserve\u00bb.add_argument(\"--\u00abdefault\u00bb-\u00abvariant\u00bb\", \u00abdefault\u00bb=None, help=\"\u00abvariant\u00bb for\u2026",
+  "focus": 146,
+  "info": {
+   "lines": "212",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 145,
+  "loc_end": 171,
+  "modified": 1795764095.6018238,
+  "path": "<corpus>/src/geobench/cli.py",
+  "score": 4.776090328170371,
+  "segment": "lines",
+  "segment_id": 261,
+  "size": 9653,
+  "z": 4.231759274218554
+ },
+ {
+  "cosine": 0.774141788482666,
+  "excerpt": "\u2026str | None, \u00abdefault\u00bb_\u00abvariant\u00bb: str | None) -> tuple[str, str | None] | None: \"\"\"Return\u2026",
+  "focus": 65,
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 5,
+  "kind": "code",
+  "loc": 65,
+  "loc_end": 83,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 3.730976237832326,
+  "segment": "lines",
+  "segment_id": 180,
+  "size": 13155,
+  "z": 3.1866451838805085
+ },
+ {
+  "cosine": 0.7493151426315308,
+  "excerpt": "## 3. Run record delta",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 408,
+  "loc_end": 443,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 3.378276485298903,
+  "segment": "lines",
+  "segment_id": 376,
+  "size": 78676,
+  "z": 2.378276485298903
+ },
+ {
+  "cosine": 0.7606337070465088,
+  "excerpt": "\u2026build_site(\u00abvariant\u00bb) returns every path of one \u00abvariant\u00bb with its kind\u2026",
+  "focus": 4,
+  "info": {
+   "lines": "385",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 37,
+  "modified": 1795764095.6052988,
+  "path": "<corpus>/src/geobench/content.py",
+  "score": 3.1003683099927897,
+  "segment": "lines",
+  "segment_id": 245,
+  "size": 17752,
+  "z": 2.7468149193995157
+ },
+ {
+  "cosine": 0.7387890815734863,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 111,
+  "loc_end": 146,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.0355423789801144,
+  "segment": "lines",
+  "segment_id": 420,
+  "size": 161605,
+  "z": 2.0355423789801144
+ },
+ {
+  "cosine": 0.7277442216873169,
+  "excerpt": "1. **Which two variants for the pilot?** Answered 2026-11-03: `legacy` and `ai` (the AI-native variant, defined in ADR-011, proposed). I recommended legacy and \u2026",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 126,
+  "loc_end": 136,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 2.6759159088667257,
+  "segment": "lines",
+  "segment_id": 329,
+  "size": 63565,
+  "z": 1.6759159088667261
+ },
+ {
+  "cosine": 0.7460534572601318,
+  "excerpt": "\u2026the model server answers and \u00abserves\u00bb the model in the plan (logic\u2026",
+  "focus": 121,
+  "info": {
+   "lines": "284",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 17,
+  "kind": "code",
+  "loc": 113,
+  "loc_end": 142,
+  "modified": 1795764095.608674,
+  "path": "<corpus>/src/geobench/runner.py",
+  "score": 2.625627677871946,
+  "segment": "lines",
+  "segment_id": 191,
+  "size": 13733,
+  "z": 2.272074287278672
+ },
+ {
+  "cosine": 0.7407708168029785,
+  "excerpt": "def _tool(name: str, description: str, props: dict, required: list[str]) -> dict:",
+  "info": {
+   "lines": "222",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 40,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 26,
+  "modified": 1795764095.6071131,
+  "path": "<corpus>/src/geobench/mcp.py",
+  "score": 2.4536221150976134,
+  "segment": "lines",
+  "segment_id": 223,
+  "size": 11461,
+  "z": 2.1000687245043395
+ },
+ {
+  "cosine": 0.7357197999954224,
+  "excerpt": "\u2026at \u00abserve\u00bb time. Importing this module registers the three \u00abvariants\u00bb in BUILDERS\u2026",
+  "focus": 5,
+  "info": {
+   "lines": "250",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 16,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 41,
+  "modified": 1795764095.6057668,
+  "path": "<corpus>/src/geobench/content_large.py",
+  "score": 2.2891583406626435,
+  "segment": "lines",
+  "segment_id": 235,
+  "size": 15959,
+  "z": 1.9356049500693697
+ },
+ {
+  "cosine": 0.7317260503768921,
+  "excerpt": "LOCAL_UA = \"geobench-local/0.1\"",
+  "info": {
+   "lines": "715",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 26,
+  "kind": "code",
+  "loc": 28,
+  "loc_end": 69,
+  "modified": 1795764095.6015787,
+  "path": "<corpus>/src/geobench/agents.py",
+  "score": 2.15911974419052,
+  "segment": "lines",
+  "segment_id": 265,
+  "size": 35317,
+  "z": 1.805566353597246
+ }
+]

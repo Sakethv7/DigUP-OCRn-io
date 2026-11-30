@@ -1,0 +1,62 @@
+[
+ {
+  "rank": 1,
+  "path": "docs/adr.md",
+  "start_line": 1566,
+  "end_line": 1579
+ },
+ {
+  "rank": 2,
+  "path": "docs/adr.md",
+  "start_line": 1728,
+  "end_line": 1735
+ },
+ {
+  "rank": 3,
+  "path": "src/geobench/content_large.py",
+  "start_line": 167,
+  "end_line": 198
+ },
+ {
+  "rank": 4,
+  "path": "tasks/tasks_large.yaml",
+  "start_line": 1,
+  "end_line": 37
+ },
+ {
+  "rank": 5,
+  "path": "src/geobench/content_large.py",
+  "start_line": 87,
+  "end_line": 109
+ },
+ {
+  "rank": 6,
+  "path": "docs/api.md",
+  "start_line": 1152,
+  "end_line": 1167
+ },
+ {
+  "rank": 7,
+  "path": "docs/adr.md",
+  "start_line": 1737,
+  "end_line": 1743
+ },
+ {
+  "rank": 8,
+  "path": "README.md",
+  "start_line": 11,
+  "end_line": 21
+ },
+ {
+  "rank": 9,
+  "path": "docs/adr.md",
+  "start_line": 1922,
+  "end_line": 1933
+ },
+ {
+  "rank": 10,
+  "path": "docs/logic_flow.md",
+  "start_line": 503,
+  "end_line": 515
+ }
+]

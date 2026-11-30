@@ -1,0 +1,196 @@
+[
+ {
+  "cosine": 0.7468726634979248,
+  "excerpt": "\u2026def \u00abidentity\u00bb_table(requests: list[dict], ranges: dict, exclude_ips: \u00abset\u00bb[str\u2026",
+  "focus": 50,
+  "info": {
+   "lines": "61",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 30,
+  "loc_end": 61,
+  "modified": 1795764095.6066017,
+  "path": "<corpus>/src/geobench/identity.py",
+  "score": 3.9404577926690854,
+  "segment": "lines",
+  "segment_id": 234,
+  "size": 2740,
+  "z": 3.5869044020758114
+ },
+ {
+  "cosine": 0.7330112457275391,
+  "excerpt": "\u2026\u00abIdentity\u00bb reference comes from runs/\u00abidentity\u00bb_reference.json, written by the \u00abidentity\u00bb\u2026",
+  "focus": 44,
+  "info": {
+   "lines": "63",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 8,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 49,
+  "modified": 1795764095.6068714,
+  "path": "<corpus>/src/geobench/interceptor.py",
+  "score": 3.3862033496011805,
+  "segment": "lines",
+  "segment_id": 231,
+  "size": 2177,
+  "z": 3.0326499590079066
+ },
+ {
+  "cosine": 0.7161130309104919,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 5,
+  "kind": "code",
+  "loc": 569,
+  "loc_end": 602,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.356967947440945,
+  "segment": "lines",
+  "segment_id": 351,
+  "size": 63565,
+  "z": 2.356967947440945
+ },
+ {
+  "cosine": 0.7281684279441833,
+  "excerpt": "def _agent_members(raw: str) -> dict[str, str]:",
+  "info": {
+   "lines": "269",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 17,
+  "kind": "code",
+  "loc": 86,
+  "loc_end": 117,
+  "modified": 1795764095.6096957,
+  "path": "<corpus>/src/geobench/webbotauth.py",
+  "score": 3.1925613053416293,
+  "segment": "lines",
+  "segment_id": 166,
+  "size": 13044,
+  "z": 2.8390079147483553
+ },
+ {
+  "cosine": 0.7089334726333618,
+  "excerpt": "- A test of whether a model can run OAuth. The harness does that part.",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 1581,
+  "loc_end": 1625,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.069890381474647,
+  "segment": "lines",
+  "segment_id": 491,
+  "size": 161605,
+  "z": 2.069890381474647
+ },
+ {
+  "cosine": 0.7064996957778931,
+  "excerpt": "\u2026normalize(answer) in accepted def \u00abidentity\u00bb_\u00abmatch\u00bb(run: dict, requests: list[dict\u2026",
+  "focus": 54,
+  "info": {
+   "lines": "233",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 47,
+  "loc_end": 73,
+  "modified": 1795764095.6074898,
+  "path": "<corpus>/src/geobench/metrics.py",
+  "score": 2.972574821268294,
+  "segment": "lines",
+  "segment_id": 215,
+  "size": 12791,
+  "z": 1.9725748212682939
+ },
+ {
+  "cosine": 0.7111824750900269,
+  "excerpt": "1. Take the decision from `interceptor.decide` and the signature verdict from `webbotauth` (both exist).",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 1229,
+  "loc_end": 1249,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 2.809336714821061,
+  "segment": "lines",
+  "segment_id": 408,
+  "size": 78676,
+  "z": 2.159817661982732
+ },
+ {
+  "cosine": 0.7215676307678223,
+  "excerpt": "<path class=\"edge\" d=\"M110,330 V370 H356\"/>",
+  "info": {
+   "lines": "97",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 18,
+  "kind": "code",
+  "loc": 81,
+  "loc_end": 97,
+  "modified": 1795764095.526381,
+  "path": "<corpus>/docs/visuals/phase-c-identity-flow.html",
+  "score": 2.7000723474498596,
+  "segment": "lines",
+  "segment_id": 565,
+  "size": 6947,
+  "z": 2.5750723474498596
+ },
+ {
+  "cosine": 0.7082928419113159,
+  "excerpt": "\u2026A vendor rows have `\u00abidentity\u00bb_\u00abmatch\u00bb: \u00abunchecked\u00bb` because the earlier probe reference\u2026",
+  "focus": 72,
+  "info": {
+   "lines": "73",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 57,
+  "loc_end": 73,
+  "modified": 1795764095.5980408,
+  "path": "<corpus>/README.md",
+  "score": 2.6937935536042703,
+  "segment": "lines",
+  "segment_id": 530,
+  "size": 6515,
+  "z": 2.0442745007659413
+ },
+ {
+  "cosine": 0.7105997800827026,
+  "excerpt": "def now_iso() -> str:",
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 28,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 38,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 2.4900717550501117,
+  "segment": "lines",
+  "segment_id": 178,
+  "size": 13155,
+  "z": 2.1365183644568377
+ }
+]

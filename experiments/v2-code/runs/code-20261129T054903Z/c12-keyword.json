@@ -1,0 +1,62 @@
+[
+ {
+  "rank": 1,
+  "path": "src/geobench/cli.py",
+  "start_line": 173,
+  "end_line": 201
+ },
+ {
+  "rank": 2,
+  "path": "docs/api.md",
+  "start_line": 829,
+  "end_line": 859
+ },
+ {
+  "rank": 3,
+  "path": "deploy/README.md",
+  "start_line": 16,
+  "end_line": 29
+ },
+ {
+  "rank": 4,
+  "path": "docs/api.md",
+  "start_line": 244,
+  "end_line": 273
+ },
+ {
+  "rank": 5,
+  "path": "src/geobench/cli.py",
+  "start_line": 145,
+  "end_line": 171
+ },
+ {
+  "rank": 6,
+  "path": "tests/test_runner.py",
+  "start_line": 328,
+  "end_line": 355
+ },
+ {
+  "rank": 7,
+  "path": "docs/api.md",
+  "start_line": 1355,
+  "end_line": 1374
+ },
+ {
+  "rank": 8,
+  "path": "plans/dry-qwen.yaml",
+  "start_line": 1,
+  "end_line": 23
+ },
+ {
+  "rank": 9,
+  "path": "src/geobench/interceptor.py",
+  "start_line": 1,
+  "end_line": 49
+ },
+ {
+  "rank": 10,
+  "path": "tests/test_runner.py",
+  "start_line": 163,
+  "end_line": 192
+ }
+]

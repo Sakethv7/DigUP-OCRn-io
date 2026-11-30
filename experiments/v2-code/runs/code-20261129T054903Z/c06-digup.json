@@ -1,0 +1,158 @@
+[
+ {
+  "cosine": 0.7209124565124512,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 138,
+  "loc_end": 168,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.10133853721239,
+  "segment": "lines",
+  "segment_id": 330,
+  "size": 63565,
+  "z": 2.1013385372123903
+ },
+ {
+  "cosine": 0.7435925006866455,
+  "excerpt": "def negotiated_twin(site: dict[str, Page], variant: str, path: str, accept: str) -> Page | None:",
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 24,
+  "kind": "code",
+  "loc": 41,
+  "loc_end": 62,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 2.9692477432549214,
+  "segment": "lines",
+  "segment_id": 179,
+  "size": 13155,
+  "z": 2.816527033590679
+ },
+ {
+  "cosine": 0.7207204699516296,
+  "excerpt": "| Part | Rule |",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 880,
+  "loc_end": 892,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 2.888844552523381,
+  "segment": "lines",
+  "segment_id": 457,
+  "size": 161605,
+  "z": 2.0952844670040514
+ },
+ {
+  "cosine": 0.7210216522216797,
+  "excerpt": "`BUILDERS` in `content.py` gets three new keys. `resolve_host` needs no change: it already accepts a variant label found in `BUILDERS`, and a label with a hyphe\u2026",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 7,
+  "kind": "code",
+  "loc": 1152,
+  "loc_end": 1167,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 2.7084635058891315,
+  "segment": "lines",
+  "segment_id": 405,
+  "size": 78676,
+  "z": 2.1047818953687627
+ },
+ {
+  "cosine": 0.7101902961730957,
+  "excerpt": "GUIDES = [(\"\u00abchoose\u00bb-a-sensor\", \"\u00abChoose\u00bb a sensor\"), (\"install-safely\", \"Install safely\"), (\"read\u2026",
+  "focus": 87,
+  "info": {
+   "lines": "250",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 87,
+  "loc_end": 109,
+  "modified": 1795764095.6057668,
+  "path": "<corpus>/src/geobench/content_large.py",
+  "score": 2.3669094424742685,
+  "segment": "lines",
+  "segment_id": 238,
+  "size": 15959,
+  "z": 1.7632278319538999
+ },
+ {
+  "cosine": 0.707227885723114,
+  "excerpt": "\u2026is the \u00abvisitor\u00bb a verified agent?}:::new H[Site sends compact markdown\u2026",
+  "focus": 542,
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 8,
+  "kind": "code",
+  "loc": 539,
+  "loc_end": 569,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 2.2734933159841626,
+  "segment": "lines",
+  "segment_id": 319,
+  "size": 38748,
+  "z": 1.6698117054637938
+ },
+ {
+  "cosine": 0.7049912214279175,
+  "excerpt": "ROBUST_PROMPT = ( \"Answer this question using the \u00abwebsite\u00bb at {start_url}.\\n\u2026",
+  "focus": 71,
+  "info": {
+   "lines": "715",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 70,
+  "loc_end": 111,
+  "modified": 1795764095.6015787,
+  "path": "<corpus>/src/geobench/agents.py",
+  "score": 2.2029627402102094,
+  "segment": "lines",
+  "segment_id": 266,
+  "size": 35317,
+  "z": 1.5992811296898406
+ },
+ {
+  "cosine": 0.7186391353607178,
+  "excerpt": "\u2026agent markdown, so the agent \u00abchooses\u00bb nothing.</p> <div class=\"key\"><span\u2026",
+  "focus": 50,
+  "info": {
+   "lines": "103",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 12,
+  "kind": "code",
+  "loc": 38,
+  "loc_end": 63,
+  "modified": 1795764095.524714,
+  "path": "<corpus>/docs/visuals/adr-028-large-site.html",
+  "score": 2.1823727402805346,
+  "segment": "lines",
+  "segment_id": 582,
+  "size": 5909,
+  "z": 2.029652030616292
+ }
+]

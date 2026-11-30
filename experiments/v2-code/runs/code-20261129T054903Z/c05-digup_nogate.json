@@ -1,0 +1,195 @@
+[
+ {
+  "cosine": 0.7936294078826904,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 138,
+  "loc_end": 168,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.7039678515418557,
+  "segment": "lines",
+  "segment_id": 330,
+  "size": 63565,
+  "z": 2.7039678515418557
+ },
+ {
+  "cosine": 0.7852467894554138,
+  "excerpt": "- The comparison bundles three shortcuts. We can see which the agent used. `llms_read` and `md_fetches` show it. We cannot say which shortcut caused a change.",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 642,
+  "loc_end": 652,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.1876323284913437,
+  "segment": "lines",
+  "segment_id": 446,
+  "size": 161605,
+  "z": 2.369144775134544
+ },
+ {
+  "cosine": 0.7788910865783691,
+  "excerpt": "The page object for `/products` on `geo-l` is still the HTML page. The markdown body for a verified agent sits in the site map under the key `md:<path>`. The ke\u2026",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 1329,
+  "loc_end": 1353,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 2.933769408631079,
+  "segment": "lines",
+  "segment_id": 415,
+  "size": 78676,
+  "z": 2.1152818552742794
+ },
+ {
+  "cosine": 0.785150408744812,
+  "excerpt": "def negotiated_twin(site: dict[str, Page], variant: str, path: str, accept: str) -> Page | None:",
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 29,
+  "kind": "code",
+  "loc": 41,
+  "loc_end": 62,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 2.490295084693546,
+  "segment": "lines",
+  "segment_id": 179,
+  "size": 13155,
+  "z": 2.365295084693546
+ },
+ {
+  "cosine": 0.7782280445098877,
+  "excerpt": "\u2026First, how \u00abdo\u00bb \u00abagents\u00bb and crawlers navigate the three surfaces? Second, \u00abdo\u00bb\u2026",
+  "focus": 3,
+  "info": {
+   "lines": "73",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 9,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 9,
+  "modified": 1795764095.5980408,
+  "path": "<corpus>/README.md",
+  "score": 2.4423516611639906,
+  "segment": "lines",
+  "segment_id": 526,
+  "size": 6515,
+  "z": 2.0887982705707167
+ },
+ {
+  "cosine": 0.7800480127334595,
+  "excerpt": "\u2026verified</text><text x=\"360\" y=\"198\">\u00abagent\u00bb?</text> <rect class=\"blue\u2026",
+  "focus": 66,
+  "info": {
+   "lines": "103",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 17,
+  "kind": "code",
+  "loc": 65,
+  "loc_end": 85,
+  "modified": 1795764095.524714,
+  "path": "<corpus>/docs/visuals/adr-028-large-site.html",
+  "score": 2.286492425131898,
+  "segment": "lines",
+  "segment_id": 583,
+  "size": 5909,
+  "z": 2.161492425131898
+ },
+ {
+  "cosine": 0.780491054058075,
+  "excerpt": "def last(log: Path) -> dict:",
+  "info": {
+   "lines": "222",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 40,
+  "kind": "code",
+  "loc": 136,
+  "loc_end": 147,
+  "modified": 1795764095.6121507,
+  "path": "<corpus>/tests/test_large_site.py",
+  "score": 2.2233827950277565,
+  "segment": "lines",
+  "segment_id": 139,
+  "size": 11456,
+  "z": 2.1791886212035974
+ },
+ {
+  "cosine": 0.7652102708816528,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 539,
+  "loc_end": 569,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 2.0629412040166617,
+  "segment": "lines",
+  "segment_id": 319,
+  "size": 38748,
+  "z": 1.5688353196153524
+ },
+ {
+  "cosine": 0.7728061676025391,
+  "excerpt": "\u2026the test site \u00absaw\u00bb: the real user \u00abagent\u00bb and source IP. Two\u2026",
+  "focus": 2,
+  "info": {
+   "lines": "89",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 35,
+  "modified": 1795764095.6082895,
+  "path": "<corpus>/src/geobench/probe.py",
+  "score": 1.9972347323672948,
+  "segment": "lines",
+  "segment_id": 198,
+  "size": 4194,
+  "z": 1.8722347323672948
+ },
+ {
+  "cosine": 0.7719449996948242,
+  "excerpt": "<!-- main column, cx=220 -->",
+  "info": {
+   "lines": "101",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 25,
+  "kind": "code",
+  "loc": 52,
+  "loc_end": 63,
+  "modified": 1795764095.5255487,
+  "path": "<corpus>/docs/visuals/exp-a-pilot-run-flow.html",
+  "score": 1.9628374982970798,
+  "segment": "lines",
+  "segment_id": 578,
+  "size": 6101,
+  "z": 1.8378374982970798
+ }
+]

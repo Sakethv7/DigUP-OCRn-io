@@ -1,0 +1,196 @@
+[
+ {
+  "cosine": 0.7763023972511292,
+  "excerpt": "def _llms_txt() -> str:",
+  "info": {
+   "lines": "250",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 12,
+  "kind": "code",
+  "loc": 201,
+  "loc_end": 217,
+  "modified": 1795764095.6057668,
+  "path": "<corpus>/src/geobench/content_large.py",
+  "score": 4.657618937154455,
+  "segment": "lines",
+  "segment_id": 243,
+  "size": 15959,
+  "z": 3.6576189371544547
+ },
+ {
+  "cosine": 0.7571298480033875,
+  "excerpt": "| Change | Rule |",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 610,
+  "loc_end": 626,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 4.025696928889813,
+  "segment": "lines",
+  "segment_id": 382,
+  "size": 78676,
+  "z": 3.0256969288898135
+ },
+ {
+  "cosine": 0.7514679431915283,
+  "excerpt": "def _llms_txt() -> str:",
+  "info": {
+   "lines": "385",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 298,
+  "loc_end": 322,
+  "modified": 1795764095.6052988,
+  "path": "<corpus>/src/geobench/content.py",
+  "score": 3.839082086331269,
+  "segment": "lines",
+  "segment_id": 254,
+  "size": 17752,
+  "z": 2.839082086331269
+ },
+ {
+  "cosine": 0.7401729822158813,
+  "excerpt": "| `geo-l` adds | The same HTML pages and facts as `legacy-l`, with no pointer lines and no `llms.txt`. The site checks the visitor with the existing identity co\u2026",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 2000,
+  "loc_end": 2005,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.466803244807766,
+  "segment": "lines",
+  "segment_id": 509,
+  "size": 161605,
+  "z": 2.466803244807766
+ },
+ {
+  "cosine": 0.7345190048217773,
+  "excerpt": "| `ai` dry run | The shortcuts would change how the agent browses | 6 of 6 correct on both variants. Claude never read `llms.txt` or a twin. It fetched the same\u2026",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 359,
+  "loc_end": 364,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.28044968778217,
+  "segment": "lines",
+  "segment_id": 340,
+  "size": 63565,
+  "z": 2.28044968778217
+ },
+ {
+  "cosine": 0.733413815498352,
+  "excerpt": "def test_list_pages_show_only_name_and_temperature_and_the_index_hides_the_fix():",
+  "info": {
+   "lines": "222",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 80,
+  "loc_end": 98,
+  "modified": 1795764095.6121507,
+  "path": "<corpus>/tests/test_large_site.py",
+  "score": 3.244022948294002,
+  "segment": "lines",
+  "segment_id": 137,
+  "size": 11456,
+  "z": 2.244022948294002
+ },
+ {
+  "cosine": 0.7251651883125305,
+  "excerpt": "\u2026get(\"/\u00abllms\u00bb.\u00abtxt\u00bb\").status_code == 200 and ai.get(\"/\u00abllms\u00bb.\u00abtxt\u00bb\").headers\u2026",
+  "focus": 84,
+  "info": {
+   "lines": "183",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 5,
+  "kind": "code",
+  "loc": 77,
+  "loc_end": 104,
+  "modified": 1795764095.6113822,
+  "path": "<corpus>/tests/test_ai_variant.py",
+  "score": 2.6216694927174875,
+  "segment": "lines",
+  "segment_id": 149,
+  "size": 8963,
+  "z": 1.9721504398791585
+ },
+ {
+  "cosine": 0.7096337676048279,
+  "excerpt": "\u2026For `ai-l` it also fetches `/\u00abllms\u00bb.\u00abtxt\u00bb` and `/index.md` and\u2026",
+  "focus": 571,
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 11,
+  "kind": "code",
+  "loc": 571,
+  "loc_end": 578,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 2.460239037905812,
+  "segment": "lines",
+  "segment_id": 320,
+  "size": 38748,
+  "z": 1.4602390379058119
+ },
+ {
+  "cosine": 0.7240554094314575,
+  "excerpt": "\u2026jump by \u00abllms\u00bb.\u00abtxt\u00bb</text><text x=\"115\" y=\"213\">or a\u2026",
+  "focus": 66,
+  "info": {
+   "lines": "103",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 20,
+  "kind": "code",
+  "loc": 65,
+  "loc_end": 85,
+  "modified": 1795764095.524714,
+  "path": "<corpus>/docs/visuals/adr-028-large-site.html",
+  "score": 2.2891258204125577,
+  "segment": "lines",
+  "segment_id": 583,
+  "size": 5909,
+  "z": 1.935572429819284
+ },
+ {
+  "cosine": 0.7128312587738037,
+  "excerpt": "\u2026also answer HTML here.\"\"\" paths = [\"/\"] + ([\"/\u00abllms\u00bb.\u00abtxt\u00bb\", \"/index.md\"] if variant == \"ai\u2026",
+  "focus": 181,
+  "info": {
+   "lines": "284",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 17,
+  "kind": "code",
+  "loc": 178,
+  "loc_end": 197,
+  "modified": 1795764095.608674,
+  "path": "<corpus>/src/geobench/runner.py",
+  "score": 2.2151465299547306,
+  "segment": "lines",
+  "segment_id": 193,
+  "size": 13733,
+  "z": 1.5656274771164016
+ }
+]

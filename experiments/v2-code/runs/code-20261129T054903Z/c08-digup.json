@@ -1,0 +1,192 @@
+[
+ {
+  "cosine": 0.7385673522949219,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 539,
+  "loc_end": 569,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 3.5460984203641654,
+  "segment": "lines",
+  "segment_id": 319,
+  "size": 38748,
+  "z": 2.546098420364165
+ },
+ {
+  "cosine": 0.7332080602645874,
+  "excerpt": "| Claimed identity | Requests | `robots.txt` read | Probes of `.env`, `.git`, `.vscode` | Trap hits | IP in published range |",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 1182,
+  "loc_end": 1200,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.1975630629366645,
+  "segment": "lines",
+  "segment_id": 475,
+  "size": 161605,
+  "z": 2.359510581530386
+ },
+ {
+  "cosine": 0.7516705393791199,
+  "excerpt": "def _claim(request: dict, ranges: dict) -> tuple[str | None, str]:",
+  "info": {
+   "lines": "61",
+   "repo": "<corpus>"
+  },
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 27,
+  "modified": 1795764095.6066017,
+  "path": "<corpus>/src/geobench/identity.py",
+  "score": 3.002295870705867,
+  "segment": "lines",
+  "segment_id": 233,
+  "size": 2740,
+  "z": 3.002295870705867
+ },
+ {
+  "cosine": 0.7218249440193176,
+  "excerpt": "\u2026Grey is the agent, which \u00abwe\u00bb \u00abdo\u00bb not control. Red is a\u2026",
+  "focus": 3,
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 41,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 2.9631987091083096,
+  "segment": "lines",
+  "segment_id": 324,
+  "size": 63565,
+  "z": 1.9631987091083092
+ },
+ {
+  "cosine": 0.73292475938797,
+  "excerpt": "1. Every `ai` page of kind `page` has exactly one twin. No other kind has a twin.",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 628,
+  "loc_end": 648,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 2.893978299428008,
+  "segment": "lines",
+  "segment_id": 383,
+  "size": 78676,
+  "z": 2.3496472454761905
+ },
+ {
+  "cosine": 0.7438253164291382,
+  "excerpt": "def negotiated_twin(site: dict[str, Page], variant: str, path: str, accept: str) -> Page | None:",
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 31,
+  "kind": "code",
+  "loc": 41,
+  "loc_end": 62,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 2.766195488262725,
+  "segment": "lines",
+  "segment_id": 179,
+  "size": 13155,
+  "z": 2.729158451225688
+ },
+ {
+  "cosine": 0.7432132959365845,
+  "excerpt": "\u2026user agent claims and by \u00abwhether\u00bb its IP is inside that vendor\u2026",
+  "focus": 2,
+  "info": {
+   "lines": "99",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 16,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 43,
+  "modified": 1795764095.6092055,
+  "path": "<corpus>/src/geobench/strangers.py",
+  "score": 2.744887528110299,
+  "segment": "lines",
+  "segment_id": 174,
+  "size": 4279,
+  "z": 2.7078504910732617
+ },
+ {
+  "cosine": 0.7390767931938171,
+  "excerpt": "def looks_like_agent(ua: str | None) -> bool:",
+  "info": {
+   "lines": "93",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 43,
+  "loc_end": 65,
+  "modified": 1795764095.6080883,
+  "path": "<corpus>/src/geobench/parse_logs.py",
+  "score": 2.668591553915757,
+  "segment": "lines",
+  "segment_id": 202,
+  "size": 3876,
+  "z": 2.563834993739972
+ },
+ {
+  "cosine": 0.7366150617599487,
+  "excerpt": "class RequestInfo:",
+  "info": {
+   "lines": "63",
+   "repo": "<corpus>"
+  },
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 49,
+  "modified": 1795764095.6068714,
+  "path": "<corpus>/src/geobench/interceptor.py",
+  "score": 2.478127936644593,
+  "segment": "lines",
+  "segment_id": 231,
+  "size": 2177,
+  "z": 2.478127936644593
+ },
+ {
+  "cosine": 0.7268549799919128,
+  "excerpt": "class _PageParser(HTMLParser):",
+  "info": {
+   "lines": "715",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 12,
+  "kind": "code",
+  "loc": 114,
+  "loc_end": 151,
+  "modified": 1795764095.6015787,
+  "path": "<corpus>/src/geobench/agents.py",
+  "score": 2.434619543509713,
+  "segment": "lines",
+  "segment_id": 267,
+  "size": 35317,
+  "z": 2.1383232472134166
+ }
+]
