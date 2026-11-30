@@ -1,0 +1,198 @@
+[
+ {
+  "cosine": 0.7282201051712036,
+  "excerpt": "\u2026\u00abIdentity\u00bb \u00abreference\u00bb comes from runs/\u00abidentity\u00bb_\u00abreference\u00bb.\u00abjson\u00bb, written by the \u00abidentity\u00bb\u2026",
+  "focus": 40,
+  "info": {
+   "lines": "63",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 49,
+  "modified": 1795764095.6068714,
+  "path": "<corpus>/src/geobench/interceptor.py",
+  "score": 4.093174562562302,
+  "segment": "lines",
+  "segment_id": 231,
+  "size": 2177,
+  "z": 3.0931745625623015
+ },
+ {
+  "cosine": 0.7127172946929932,
+  "excerpt": "\u2026geobench.\u00abidentity\u00bb import \u00abidentity\u00bb_table from geobench.interceptor import \u00abload\u00bb_\u00abreference\u00bb from\u2026",
+  "focus": 2,
+  "info": {
+   "lines": "212",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 45,
+  "modified": 1795764095.6018238,
+  "path": "<corpus>/src/geobench/cli.py",
+  "score": 3.5419073023983514,
+  "segment": "lines",
+  "segment_id": 257,
+  "size": 9653,
+  "z": 2.5419073023983514
+ },
+ {
+  "cosine": 0.704395055770874,
+  "excerpt": "def ip_prefix(ip: str) -> str:",
+  "info": {
+   "lines": "89",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 35,
+  "modified": 1795764095.6082895,
+  "path": "<corpus>/src/geobench/probe.py",
+  "score": 3.2459752934587707,
+  "segment": "lines",
+  "segment_id": 198,
+  "size": 4194,
+  "z": 2.2459752934587707
+ },
+ {
+  "cosine": 0.720775842666626,
+  "excerpt": "\u2026geobench botkey\") key = serialization.\u00abload\u00bb_pem_private_key(path.read_bytes(), password\u2026",
+  "focus": 9,
+  "info": {
+   "lines": "114",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 18,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 38,
+  "modified": 1795764095.6013188,
+  "path": "<corpus>/src/geobench/account_auth.py",
+  "score": 3.1820160674876385,
+  "segment": "lines",
+  "segment_id": 290,
+  "size": 5793,
+  "z": 2.8284626768943646
+ },
+ {
+  "cosine": 0.7022526264190674,
+  "excerpt": "- **Tasks.** `tl01` needs 4 pages (list page 3 is reached directly), `tl02` 3, `tl03` 4 (both releases of the product), `tl04` 5, `tl05` 6, `tl06` 3, `tl07` 4, \u2026",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 1324,
+  "loc_end": 1328,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 3.169792258097197,
+  "segment": "lines",
+  "segment_id": 414,
+  "size": 78676,
+  "z": 2.169792258097197
+ },
+ {
+  "cosine": 0.7239420413970947,
+  "excerpt": "\u2026int, dict, object, dict] def \u00abload\u00bb_user_secret() -> str | None: \"\"\"From GEOBENCH\u2026",
+  "info": {
+   "lines": "134",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 36,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 38,
+  "modified": 1795764095.6077118,
+  "path": "<corpus>/src/geobench/oauth.py",
+  "score": 3.066050113974455,
+  "segment": "lines",
+  "segment_id": 208,
+  "size": 7334,
+  "z": 2.941050113974455
+ },
+ {
+  "cosine": 0.7080909013748169,
+  "excerpt": "\u2026ignored) \u2514\u2500\u2500 tests/ ``` ## Known gaps - `\u00abidentity\u00bb_\u00abreference\u00bb.\u00abjson\u00bb` is on the laptop only\u2026",
+  "focus": 72,
+  "info": {
+   "lines": "73",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 7,
+  "kind": "code",
+  "loc": 57,
+  "loc_end": 73,
+  "modified": 1795764095.5980408,
+  "path": "<corpus>/README.md",
+  "score": 3.026915592976092,
+  "segment": "lines",
+  "segment_id": 530,
+  "size": 6515,
+  "z": 2.377396540137763
+ },
+ {
+  "cosine": 0.7064322829246521,
+  "excerpt": "def now_iso() -> str:",
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 8,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 38,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 2.9679364775463544,
+  "segment": "lines",
+  "segment_id": 178,
+  "size": 13155,
+  "z": 2.3184174247080254
+ },
+ {
+  "cosine": 0.696516752243042,
+  "excerpt": "\u2026client, log = site(tmp_path) ref = tmp_path / \"\u00abidentity\u00bb_\u00abreference\u00bb.\u00abjson\u00bb\" def\u2026",
+  "focus": 166,
+  "info": {
+   "lines": "371",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 5,
+  "kind": "code",
+  "loc": 163,
+  "loc_end": 192,
+  "modified": 1795764095.613683,
+  "path": "<corpus>/tests/test_runner.py",
+  "score": 2.9658292640254493,
+  "segment": "lines",
+  "segment_id": 83,
+  "size": 16740,
+  "z": 1.9658292640254493
+ },
+ {
+  "cosine": 0.7034382820129395,
+  "excerpt": "\u2026return [\u00abjson\u00bb.\u00abloads\u00bb(x) for x in log.read_text().splitlines()] def\u2026",
+  "focus": 1,
+  "info": {
+   "lines": "704",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 12,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 46,
+  "modified": 1795764095.6133933,
+  "path": "<corpus>/tests/test_phase_bc.py",
+  "score": 2.8614722540529427,
+  "segment": "lines",
+  "segment_id": 90,
+  "size": 40121,
+  "z": 2.2119532012146137
+ }
+]

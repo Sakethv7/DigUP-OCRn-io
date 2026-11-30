@@ -1,0 +1,196 @@
+[
+ {
+  "cosine": 0.7973877191543579,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 569,
+  "loc_end": 602,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.7684661546862475,
+  "segment": "lines",
+  "segment_id": 351,
+  "size": 63565,
+  "z": 2.974906069166918
+ },
+ {
+  "cosine": 0.792860209941864,
+  "excerpt": "\u2026\u00abWe\u00bb cannot test \u00abwhether\u00bb Claude's real tools sign \u00abrequests\u00bb, except by\u2026",
+  "focus": 1499,
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 1497,
+  "loc_end": 1512,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.6572013916455712,
+  "segment": "lines",
+  "segment_id": 487,
+  "size": 161605,
+  "z": 2.8636413061262416
+ },
+ {
+  "cosine": 0.7928479313850403,
+  "excerpt": "Required request headers: `Signature-Agent`, `Signature-Input`, `Signature`. The covered components include `@authority` and `signature-agent`. The signature pa\u2026",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 991,
+  "loc_end": 1007,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 3.6568996427917635,
+  "segment": "lines",
+  "segment_id": 396,
+  "size": 78676,
+  "z": 2.863339557272434
+ },
+ {
+  "cosine": 0.8103228807449341,
+  "excerpt": "def _verify(self, lower: dict, agent_url: str, authority: str, method: str, path: str) -> Verdict:",
+  "info": {
+   "lines": "269",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 9,
+  "kind": "code",
+  "loc": 239,
+  "loc_end": 260,
+  "modified": 1795764095.6096957,
+  "path": "<corpus>/src/geobench/webbotauth.py",
+  "score": 3.4455118723162688,
+  "segment": "lines",
+  "segment_id": 171,
+  "size": 13044,
+  "z": 3.2927911626520263
+ },
+ {
+  "cosine": 0.7898406982421875,
+  "excerpt": "\u2026return name, \"\u00absignature\u00bb_only\" claim = claimed_bot(\u00abrequest\u00bb.get(\"ua\"), ranges) return\u2026",
+  "focus": 20,
+  "info": {
+   "lines": "61",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 27,
+  "modified": 1795764095.6066017,
+  "path": "<corpus>/src/geobench/identity.py",
+  "score": 3.0700018485688343,
+  "segment": "lines",
+  "segment_id": 233,
+  "size": 2740,
+  "z": 2.789435989693987
+ },
+ {
+  "cosine": 0.7945545315742493,
+  "excerpt": "def test_signature_verdicts():",
+  "info": {
+   "lines": "704",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 13,
+  "kind": "code",
+  "loc": 139,
+  "loc_end": 152,
+  "modified": 1795764095.6133933,
+  "path": "<corpus>/tests/test_phase_bc.py",
+  "score": 3.0580004280154243,
+  "segment": "lines",
+  "segment_id": 95,
+  "size": 40121,
+  "z": 2.905279718351182
+ },
+ {
+  "cosine": 0.7869237661361694,
+  "excerpt": "def test_my_signer_verifies_on_their_verifier():",
+  "info": {
+   "lines": "45",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 69,
+  "kind": "code",
+  "loc": 40,
+  "loc_end": 45,
+  "modified": 1795764095.6118667,
+  "path": "<corpus>/tests/test_interop_cloudflare.py",
+  "score": 2.7717465192268658,
+  "segment": "lines",
+  "segment_id": 144,
+  "size": 2020,
+  "z": 2.717751594511262
+ },
+ {
+  "cosine": 0.7712241411209106,
+  "excerpt": "<svg viewBox=\"0 0 840 700\" role=\"img\" aria-label=\"Phase C identity flow\">",
+  "info": {
+   "lines": "97",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 11,
+  "kind": "code",
+  "loc": 52,
+  "loc_end": 67,
+  "modified": 1795764095.526381,
+  "path": "<corpus>/docs/visuals/phase-c-identity-flow.html",
+  "score": 2.612494923786431,
+  "segment": "lines",
+  "segment_id": 563,
+  "size": 6947,
+  "z": 2.3319290649115834
+ },
+ {
+  "cosine": 0.7721444368362427,
+  "excerpt": "// Their verifier, \u00abchecking\u00bb headers that my signer made. Input: JSON on stdin\u2026",
+  "focus": 2,
+  "info": {
+   "lines": "16",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 45,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 16,
+  "modified": 1795764095.553847,
+  "path": "<corpus>/tests/interop/their_verify.mjs",
+  "score": 2.5072662906087917,
+  "segment": "lines",
+  "segment_id": 533,
+  "size": 951,
+  "z": 2.3545455809445492
+ },
+ {
+  "cosine": 0.7714764475822449,
+  "excerpt": "\u2026\u00abrequest\u00bb = new \u00abRequest\u00bb(\"https://ab12cd34.account.example.test/about\", { headers: { \"\u00abSignature\u00bb-Agent\u2026",
+  "focus": 2,
+  "info": {
+   "lines": "19",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 19,
+  "modified": 1795764095.5535877,
+  "path": "<corpus>/tests/interop/their_sign.mjs",
+  "score": 2.4908502740814957,
+  "segment": "lines",
+  "segment_id": 534,
+  "size": 1280,
+  "z": 2.3381295644172533
+ }
+]

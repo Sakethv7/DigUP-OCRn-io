@@ -1,0 +1,62 @@
+[
+ {
+  "rank": 1,
+  "path": "docs/architecture.md",
+  "start_line": 483,
+  "end_line": 489
+ },
+ {
+  "rank": 2,
+  "path": "docs/logic_flow.md",
+  "start_line": 517,
+  "end_line": 537
+ },
+ {
+  "rank": 3,
+  "path": "docs/adr.md",
+  "start_line": 2166,
+  "end_line": 2172
+ },
+ {
+  "rank": 4,
+  "path": "src/geobench/runner.py",
+  "start_line": 145,
+  "end_line": 175
+ },
+ {
+  "rank": 5,
+  "path": "docs/logic_flow.md",
+  "start_line": 483,
+  "end_line": 501
+ },
+ {
+  "rank": 6,
+  "path": "FINDINGS.md",
+  "start_line": 1,
+  "end_line": 11
+ },
+ {
+  "rank": 7,
+  "path": "docs/logic_flow.md",
+  "start_line": 116,
+  "end_line": 137
+ },
+ {
+  "rank": 8,
+  "path": "docs/logic_flow.md",
+  "start_line": 253,
+  "end_line": 277
+ },
+ {
+  "rank": 9,
+  "path": "docs/logic_flow.md",
+  "start_line": 447,
+  "end_line": 481
+ },
+ {
+  "rank": 10,
+  "path": "src/geobench/agents.py",
+  "start_line": 556,
+  "end_line": 586
+ }
+]

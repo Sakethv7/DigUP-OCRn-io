@@ -1,0 +1,193 @@
+[
+ {
+  "cosine": 0.7528727054595947,
+  "excerpt": "**DNS record and A record.** A DNS record is one line in the phone book. An A record says \"this name points to this IPv4 address\". We added two: `legacy` and `a\u2026",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 299,
+  "loc_end": 315,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.4598914892802406,
+  "segment": "lines",
+  "segment_id": 335,
+  "size": 63565,
+  "z": 2.666331403760911
+ },
+ {
+  "cosine": 0.7395832538604736,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 7,
+  "kind": "code",
+  "loc": 899,
+  "loc_end": 933,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 3.0616441848246696,
+  "segment": "lines",
+  "segment_id": 393,
+  "size": 78676,
+  "z": 2.26808409930534
+ },
+ {
+  "cosine": 0.7454103231430054,
+  "excerpt": "<!-- main column, cx=220 -->",
+  "info": {
+   "lines": "95",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 21,
+  "kind": "code",
+  "loc": 52,
+  "loc_end": 63,
+  "modified": 1795764095.524489,
+  "path": "<corpus>/docs/visuals/adr-009-per-run-host.html",
+  "score": 2.723270755534805,
+  "segment": "lines",
+  "segment_id": 587,
+  "size": 5773,
+  "z": 2.4427048966599574
+ },
+ {
+  "cosine": 0.7333626747131348,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 162,
+  "loc_end": 194,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 2.6853525339995463,
+  "segment": "lines",
+  "segment_id": 422,
+  "size": 161605,
+  "z": 2.0816709234791775
+ },
+ {
+  "cosine": 0.7414840459823608,
+  "excerpt": "<svg viewBox=\"0 0 840 700\" role=\"img\" aria-label=\"Phase C identity flow\">",
+  "info": {
+   "lines": "97",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 35,
+  "kind": "code",
+  "loc": 52,
+  "loc_end": 67,
+  "modified": 1795764095.526381,
+  "path": "<corpus>/docs/visuals/phase-c-identity-flow.html",
+  "score": 2.6056113258653695,
+  "segment": "lines",
+  "segment_id": 563,
+  "size": 6947,
+  "z": 2.325045466990522
+ },
+ {
+  "cosine": 0.7413568496704102,
+  "excerpt": "def log(request: Request, variant: str, run_token: str | None, status: int, size: int, kind: str, decision: Decision, negotiated: bool, extra: dict | None = Non\u2026",
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 22,
+  "kind": "code",
+  "loc": 110,
+  "loc_end": 142,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 2.601799611891077,
+  "segment": "lines",
+  "segment_id": 182,
+  "size": 13155,
+  "z": 2.3212337530162297
+ },
+ {
+  "cosine": 0.7312495708465576,
+  "excerpt": "\u2026A token that is in no run \u00abrecord\u00bb leaves the \u00abrequest\u00bb unassigned\u2026",
+  "focus": 3,
+  "info": {
+   "lines": "93",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 13,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 40,
+  "modified": 1795764095.6080883,
+  "path": "<corpus>/src/geobench/parse_logs.py",
+  "score": 2.2989130317370585,
+  "segment": "lines",
+  "segment_id": 201,
+  "size": 3876,
+  "z": 2.018347172862211
+ },
+ {
+  "cosine": 0.7190291285514832,
+  "excerpt": "1. The parser fetches the new log lines from the VPS (`rsync` of `requests.jsonl`).",
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 76,
+  "loc_end": 96,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 2.2558166664288506,
+  "segment": "lines",
+  "segment_id": 299,
+  "size": 38748,
+  "z": 1.6521350559084818
+ },
+ {
+  "cosine": 0.7272583842277527,
+  "excerpt": "<!-- main column, cx=360 -->",
+  "info": {
+   "lines": "109",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 37,
+  "kind": "code",
+  "loc": 59,
+  "loc_end": 72,
+  "modified": 1795764095.5259628,
+  "path": "<corpus>/docs/visuals/phase-a-run-flow.html",
+  "score": 2.051463299849518,
+  "segment": "lines",
+  "segment_id": 573,
+  "size": 6810,
+  "z": 1.8987425901852757
+ },
+ {
+  "cosine": 0.7255806922912598,
+  "excerpt": "def large_precheck(http: httpx.Client, base: str, variant: str) -> None:",
+  "info": {
+   "lines": "284",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 18,
+  "kind": "code",
+  "loc": 178,
+  "loc_end": 197,
+  "modified": 1795764095.608674,
+  "path": "<corpus>/src/geobench/runner.py",
+  "score": 2.001187614172666,
+  "segment": "lines",
+  "segment_id": 193,
+  "size": 13733,
+  "z": 1.8484669045084234
+ }
+]

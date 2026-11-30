@@ -1,0 +1,62 @@
+[
+ {
+  "rank": 1,
+  "path": "docs/adr.md",
+  "start_line": 654,
+  "end_line": 666
+ },
+ {
+  "rank": 2,
+  "path": "docs/adr.md",
+  "start_line": 1979,
+  "end_line": 1989
+ },
+ {
+  "rank": 3,
+  "path": "docs/adr.md",
+  "start_line": 581,
+  "end_line": 588
+ },
+ {
+  "rank": 4,
+  "path": "docs/adr.md",
+  "start_line": 2016,
+  "end_line": 2026
+ },
+ {
+  "rank": 5,
+  "path": "docs/adr.md",
+  "start_line": 1202,
+  "end_line": 1219
+ },
+ {
+  "rank": 6,
+  "path": "README.md",
+  "start_line": 11,
+  "end_line": 21
+ },
+ {
+  "rank": 7,
+  "path": "docs/adr.md",
+  "start_line": 326,
+  "end_line": 346
+ },
+ {
+  "rank": 8,
+  "path": "docs/adr.md",
+  "start_line": 1497,
+  "end_line": 1512
+ },
+ {
+  "rank": 9,
+  "path": "docs/adr.md",
+  "start_line": 1566,
+  "end_line": 1579
+ },
+ {
+  "rank": 10,
+  "path": "docs/adr.md",
+  "start_line": 2049,
+  "end_line": 2059
+ }
+]

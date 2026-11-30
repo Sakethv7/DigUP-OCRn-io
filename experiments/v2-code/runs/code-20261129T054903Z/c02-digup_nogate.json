@@ -1,0 +1,196 @@
+[
+ {
+  "cosine": 0.7524664402008057,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 5,
+  "kind": "code",
+  "loc": 569,
+  "loc_end": 602,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.9164037953820428,
+  "segment": "lines",
+  "segment_id": 351,
+  "size": 63565,
+  "z": 2.9164037953820428
+ },
+ {
+  "cosine": 0.7677282094955444,
+  "excerpt": "\u2026status, headers, info) for the \u00abprotected\u00bb \u00abpage\u00bb. 200 means serve it.\"\"\" metadata\u2026",
+  "focus": 122,
+  "info": {
+   "lines": "134",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 11,
+  "kind": "code",
+  "loc": 120,
+  "loc_end": 134,
+  "modified": 1795764095.6077118,
+  "path": "<corpus>/src/geobench/oauth.py",
+  "score": 3.6231360659013787,
+  "segment": "lines",
+  "segment_id": 213,
+  "size": 7334,
+  "z": 3.393496402515456
+ },
+ {
+  "cosine": 0.7411168813705444,
+  "excerpt": "1. Do nothing. Keep the IP check from ADR-017.",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 1488,
+  "loc_end": 1495,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.5616093736101164,
+  "segment": "lines",
+  "segment_id": 486,
+  "size": 161605,
+  "z": 2.5616093736101164
+ },
+ {
+  "cosine": 0.7536172866821289,
+  "excerpt": "\u2026a public \u00abpage\u00bb. The token check is separate. It \u00abdecides\u00bb who may\u2026",
+  "focus": 95,
+  "info": {
+   "lines": "97",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 23,
+  "kind": "code",
+  "loc": 81,
+  "loc_end": 97,
+  "modified": 1795764095.526381,
+  "path": "<corpus>/docs/visuals/phase-c-identity-flow.html",
+  "score": 3.4464858721619183,
+  "segment": "lines",
+  "segment_id": 565,
+  "size": 6947,
+  "z": 2.952379987760609
+ },
+ {
+  "cosine": 0.7481691837310791,
+  "excerpt": "def negotiated_twin(site: dict[str, Page], variant: str, path: str, accept: str) -> Page | None:",
+  "info": {
+   "lines": "234",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 7,
+  "kind": "code",
+  "loc": 41,
+  "loc_end": 62,
+  "modified": 1795764095.6090105,
+  "path": "<corpus>/src/geobench/server.py",
+  "score": 3.276174711597878,
+  "segment": "lines",
+  "segment_id": 179,
+  "size": 13155,
+  "z": 2.782068827196569
+ },
+ {
+  "cosine": 0.7413381338119507,
+  "excerpt": "\u2026\u00abPage\u00bb(\"\u00abprotected\u00bb\", \"\"), } BUILDERS = {\"legacy\": _legacy_\u00abpages\u00bb, \"ai\": _ai_\u00abpages\u00bb, \"native\": _native_\u00abpages\u00bb\u2026",
+  "focus": 362,
+  "info": {
+   "lines": "385",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 17,
+  "kind": "code",
+  "loc": 357,
+  "loc_end": 385,
+  "modified": 1795764095.6052988,
+  "path": "<corpus>/src/geobench/content.py",
+  "score": 2.9220792561294955,
+  "segment": "lines",
+  "segment_id": 256,
+  "size": 17752,
+  "z": 2.5685258655362215
+ },
+ {
+  "cosine": 0.7188488841056824,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 899,
+  "loc_end": 933,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 2.865497627615164,
+  "segment": "lines",
+  "segment_id": 393,
+  "size": 78676,
+  "z": 1.865497627615164
+ },
+ {
+  "cosine": 0.7386508584022522,
+  "excerpt": "def authorize(client, challenge, **override):",
+  "info": {
+   "lines": "704",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 239,
+  "loc_end": 262,
+  "modified": 1795764095.6133933,
+  "path": "<corpus>/tests/test_phase_bc.py",
+  "score": 2.838073319036701,
+  "segment": "lines",
+  "segment_id": 99,
+  "size": 40121,
+  "z": 2.484519928443427
+ },
+ {
+  "cosine": 0.7392422556877136,
+  "excerpt": "def \u00abdecide\u00bb(req: RequestInfo, mode: str, reference: dict) -> Decision: try: agent = _match\u2026",
+  "focus": 52,
+  "info": {
+   "lines": "63",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 52,
+  "loc_end": 63,
+  "modified": 1795764095.6068714,
+  "path": "<corpus>/src/geobench/interceptor.py",
+  "score": 2.628007383424789,
+  "segment": "lines",
+  "segment_id": 232,
+  "size": 2177,
+  "z": 2.503007383424789
+ },
+ {
+  "cosine": 0.7006187438964844,
+  "excerpt": "1. Read the three signature headers. If all are missing, the verdict is `absent`.",
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 503,
+  "loc_end": 515,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 2.2956118592716312,
+  "segment": "lines",
+  "segment_id": 317,
+  "size": 38748,
+  "z": 1.2956118592716312
+ }
+]

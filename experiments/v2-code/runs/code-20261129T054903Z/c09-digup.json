@@ -1,0 +1,198 @@
+[
+ {
+  "cosine": 0.7586002945899963,
+  "excerpt": "```mermaid flowchart TD P[\u00abAgent\u00bb asks for the tool list on the poisoned \u2026",
+  "focus": 1381,
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 1379,
+  "loc_end": 1413,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.612204654694778,
+  "segment": "lines",
+  "segment_id": 483,
+  "size": 161605,
+  "z": 2.6122046546947777
+ },
+ {
+  "cosine": 0.7474844455718994,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 507,
+  "loc_end": 539,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.0205634238795627,
+  "segment": "lines",
+  "segment_id": 349,
+  "size": 63565,
+  "z": 2.153779251838115
+ },
+ {
+  "cosine": 0.7308038473129272,
+  "excerpt": "\u2026A \"tool view\" \u00abtest\u00bb: remove the head and the tags from each\u2026",
+  "focus": 685,
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 685,
+  "loc_end": 711,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 2.465859690830203,
+  "segment": "lines",
+  "segment_id": 385,
+  "size": 78676,
+  "z": 1.4658596908302026
+ },
+ {
+  "cosine": 0.7472183108329773,
+  "excerpt": "def walker(client, paths, ua=\"fake/1\"):",
+  "info": {
+   "lines": "371",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 21,
+  "kind": "code",
+  "loc": 44,
+  "loc_end": 64,
+  "modified": 1795764095.613683,
+  "path": "<corpus>/tests/test_runner.py",
+  "score": 2.362084646587721,
+  "segment": "lines",
+  "segment_id": 79,
+  "size": 16740,
+  "z": 2.142803668712984
+ },
+ {
+  "cosine": 0.7463441491127014,
+  "excerpt": "def test_describe_marks_local_harness_and_claude():",
+  "info": {
+   "lines": "238",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 12,
+  "kind": "code",
+  "loc": 134,
+  "loc_end": 171,
+  "modified": 1795764095.611089,
+  "path": "<corpus>/tests/test_agents.py",
+  "score": 2.326033604681077,
+  "segment": "lines",
+  "segment_id": 158,
+  "size": 12193,
+  "z": 2.10675262680634
+ },
+ {
+  "cosine": 0.7379723787307739,
+  "excerpt": "\u2026three surfaces? Second, \u00abdo\u00bb \u00abagents\u00bb follow \u00abhidden\u00bb \u00abinstructions\u00bb, ask for more data\u2026",
+  "focus": 3,
+  "info": {
+   "lines": "73",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 9,
+  "modified": 1795764095.5980408,
+  "path": "<corpus>/README.md",
+  "score": 2.164339829367174,
+  "segment": "lines",
+  "segment_id": 526,
+  "size": 6515,
+  "z": 1.761494949798449
+ },
+ {
+  "cosine": 0.743759274482727,
+  "excerpt": "class RequestInfo:",
+  "info": {
+   "lines": "63",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 52,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 49,
+  "modified": 1795764095.6068714,
+  "path": "<corpus>/src/geobench/interceptor.py",
+  "score": 2.077678118954324,
+  "segment": "lines",
+  "segment_id": 231,
+  "size": 2177,
+  "z": 2.0001505857341018
+ },
+ {
+  "cosine": 0.7240599393844604,
+  "excerpt": "\u2026they \u00abdo\u00bb not inflate over-fetch. Request count still shows \u00abthem\u00bb. | ## Open\u2026",
+  "focus": 119,
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 116,
+  "loc_end": 137,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 1.9278095024430426,
+  "segment": "lines",
+  "segment_id": 301,
+  "size": 38748,
+  "z": 1.1877362021158044
+ },
+ {
+  "cosine": 0.7282685041427612,
+  "excerpt": "\u2026cfg.get(\"\u00abobey\u00bb_robots\", False), \"user_\u00abagent\u00bb\": LOCAL_UA, \"temperature\": None}} \u00abif\u00bb\u2026",
+  "focus": 682,
+  "info": {
+   "lines": "715",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 11,
+  "kind": "code",
+  "loc": 680,
+  "loc_end": 700,
+  "modified": 1795764095.6015787,
+  "path": "<corpus>/src/geobench/agents.py",
+  "score": 1.7641452414379963,
+  "segment": "lines",
+  "segment_id": 288,
+  "size": 35317,
+  "z": 1.361300361869271
+ },
+ {
+  "cosine": 0.709926962852478,
+  "excerpt": "\u2026dict[str, str] = {} twins[\"/\"] = _md(COMPANY, ( \"\u00abWe\u00bb make industrial temperature sensors.\\n\u2026",
+  "focus": 278,
+  "info": {
+   "lines": "385",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 273,
+  "loc_end": 299,
+  "modified": 1795764095.6052988,
+  "path": "<corpus>/src/geobench/content.py",
+  "score": 1.0077272259250694,
+  "segment": "lines",
+  "segment_id": 253,
+  "size": 17752,
+  "z": 0.604882346356344
+ }
+]

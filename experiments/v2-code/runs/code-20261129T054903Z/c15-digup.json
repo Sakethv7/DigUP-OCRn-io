@@ -1,0 +1,193 @@
+[
+ {
+  "cosine": 0.7895705699920654,
+  "excerpt": "def test_\u00ablarge\u00bb_measures_match_a_fixed_log(): \u00abtask\u00bb = \u00abTASKS\u00bb[\"tl03\"] log\u2026",
+  "focus": 200,
+  "info": {
+   "lines": "222",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 200,
+  "loc_end": 222,
+  "modified": 1795764095.6121507,
+  "path": "<corpus>/tests/test_large_site.py",
+  "score": 4.587239824414085,
+  "segment": "lines",
+  "segment_id": 142,
+  "size": 11456,
+  "z": 3.937720771575756
+ },
+ {
+  "cosine": 0.7689257264137268,
+  "excerpt": "`load_tasks` keeps its rule: exactly one task in the file has `kind: injection`. This is why the large tasks have their own file. The CLI flag `--tasks tasks/ta\u2026",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 1251,
+  "loc_end": 1266,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 4.298607783788378,
+  "segment": "lines",
+  "segment_id": 409,
+  "size": 78676,
+  "z": 3.298607783788378
+ },
+ {
+  "cosine": 0.7516871690750122,
+  "excerpt": "plan_id: large-1",
+  "info": {
+   "lines": "19",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 8,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 19,
+  "modified": 1795764095.5273488,
+  "path": "<corpus>/plans/archive/large-1.yaml",
+  "score": 3.7649449423101413,
+  "segment": "lines",
+  "segment_id": 560,
+  "size": 772,
+  "z": 2.7649449423101413
+ },
+ {
+  "cosine": 0.770378053188324,
+  "excerpt": "\u2026Path) -> dict[str, \u00abTask\u00bb]: \u00abtasks\u00bb = {} for row in \u00abyaml\u00bb.safe_load(path\u2026",
+  "focus": 24,
+  "info": {
+   "lines": "42",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 22,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 42,
+  "modified": 1795764095.6093638,
+  "path": "<corpus>/src/geobench/tasks.py",
+  "score": 3.697121597580513,
+  "segment": "lines",
+  "segment_id": 173,
+  "size": 1500,
+  "z": 3.343568206987239
+ },
+ {
+  "cosine": 0.7602821588516235,
+  "excerpt": "- task_id: tl01",
+  "info": {
+   "lines": "70",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 37,
+  "modified": 1795764095.610747,
+  "path": "<corpus>/tasks/tasks_large.yaml",
+  "score": 3.680543492204853,
+  "segment": "lines",
+  "segment_id": 162,
+  "size": 2869,
+  "z": 3.031024439366524
+ },
+ {
+  "cosine": 0.7525264620780945,
+  "excerpt": "def \u00ablarge\u00bb_measures(requests: list[dict], \u00abtask\u00bb: \u00abTask\u00bb) -> dict: \"\"\"Measures of the\u2026",
+  "focus": 124,
+  "info": {
+   "lines": "233",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 16,
+  "kind": "code",
+  "loc": 124,
+  "loc_end": 136,
+  "modified": 1795764095.6074898,
+  "path": "<corpus>/src/geobench/metrics.py",
+  "score": 3.440446418158532,
+  "segment": "lines",
+  "segment_id": 218,
+  "size": 12791,
+  "z": 2.790927365320203
+ },
+ {
+  "cosine": 0.7346315383911133,
+  "excerpt": "plan_id: large-raw",
+  "info": {
+   "lines": "21",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 7,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 21,
+  "modified": 1795764095.5291822,
+  "path": "<corpus>/plans/large-raw.yaml",
+  "score": 3.2369450548989365,
+  "segment": "lines",
+  "segment_id": 552,
+  "size": 817,
+  "z": 2.2369450548989365
+ },
+ {
+  "cosine": 0.7318940162658691,
+  "excerpt": "\u2026Six new DNS records. | | \u00abTasks\u00bb | New file `\u00abtasks\u00bb/\u00abtasks\u00bb_\u00ablarge\u00bb.\u00abyaml\u00bb`, eight\u2026",
+  "focus": 761,
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 10,
+  "kind": "code",
+  "loc": 758,
+  "loc_end": 773,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.152198181523031,
+  "segment": "lines",
+  "segment_id": 363,
+  "size": 63565,
+  "z": 2.152198181523031
+ },
+ {
+  "cosine": 0.7306967377662659,
+  "excerpt": "plan_id: large-dry",
+  "info": {
+   "lines": "17",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 17,
+  "modified": 1795764095.5290012,
+  "path": "<corpus>/plans/large-dry.yaml",
+  "score": 3.1151334182957666,
+  "segment": "lines",
+  "segment_id": 553,
+  "size": 633,
+  "z": 2.1151334182957666
+ },
+ {
+  "cosine": 0.7228560447692871,
+  "info": {
+   "lines": "17",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 9,
+  "kind": "code",
+  "modified": 1795764095.5288613,
+  "path": "<corpus>/plans/large-dry-geo.yaml",
+  "score": 2.872405072662744,
+  "segment": "name",
+  "segment_id": 22,
+  "size": 621,
+  "z": 1.872405072662744
+ }
+]

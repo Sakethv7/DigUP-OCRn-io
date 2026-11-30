@@ -39,6 +39,17 @@ In the 40 saved result lists from the v1 parsing test, no list names a file twic
 - No person checked this run.
 - This copy does not include the saved indexes or the raw result lists, so you cannot rerun the check or the count from it.
 
+## Code search: one result per file
+
+This check concerns the v2 code test, in `experiments/v2-code/`. No saved DigUp list names a file twice, but the frozen keyword lists often did. Claude kept only the best stretch of code per file for the keyword search and scored it again.
+
+| Behaviour questions (9), expected lines found | DigUp | Keyword as frozen | Keyword, one per file |
+| --- | --- | --- | --- |
+| in the top 3 | 3 | 0 | 0 |
+| in the top 10 | 7 | 1 | 4 |
+
+On the 5 naming questions, the keyword top three stayed at 1 and its top ten rose from 4 to 5. The frozen verdict does not change. The "one per file" column needs the saved code index, which is not in this copy.
+
 ## Effect on an earlier statement
 
 `experiments/runs/REVIEW-q02.md` says that neither engine put page 6 in the top 10. This check agrees. It also says the miss comes from the wording of q02. That cause is still a guess and is not tested.

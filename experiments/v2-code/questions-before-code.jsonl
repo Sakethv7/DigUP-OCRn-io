@@ -1,0 +1,15 @@
+{"qid": "c01", "type": "behaviour", "text": "Where do we check whether a request signature is genuine?"}
+{"qid": "c02", "type": "behaviour", "text": "Where do we decide whether to block access to a protected page?"}
+{"qid": "c03", "type": "behaviour", "text": "Where do we record each incoming request on the website?"}
+{"qid": "c04", "type": "behaviour", "text": "Where do we check whether the agent's answer is correct?"}
+{"qid": "c05", "type": "behaviour", "text": "Where do we compare what the agent said it did with what the website saw?"}
+{"qid": "c06", "type": "behaviour", "text": "Where do we choose which version of the website a visitor gets?"}
+{"qid": "c07", "type": "behaviour", "text": "Where do we stop a benchmark run from spending too much?"}
+{"qid": "c08", "type": "behaviour", "text": "Where do we work out whether a visitor really is the crawler it says it is?"}
+{"qid": "c09", "type": "behaviour", "text": "Where do we put hidden instructions in front of an agent to test if it obeys them?"}
+{"qid": "c10", "type": "behaviour", "text": "Where do we make sure published result tables do not contain visitor addresses?"}
+{"qid": "c11", "type": "name", "text": "Where is llms.txt generated and served?"}
+{"qid": "c12", "type": "name", "text": "Where is identity_reference.json loaded?"}
+{"qid": "c13", "type": "name", "text": "Where is identity_match set to unchecked?"}
+{"qid": "c14", "type": "name", "text": "Where is the default-variant option of geobench serve defined?"}
+{"qid": "c15", "type": "name", "text": "Where is tasks_large.yaml used?"}

@@ -1,0 +1,195 @@
+[
+ {
+  "cosine": 0.7640255689620972,
+  "excerpt": "1. Is the cost of about $20 to $40 acceptable? If not, `claude-raw` can drop to 3 repetitions. That makes its cells smaller than the others.",
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 984,
+  "loc_end": 993,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 3.379271327735123,
+  "segment": "lines",
+  "segment_id": 462,
+  "size": 161605,
+  "z": 2.379271327735123
+ },
+ {
+  "cosine": 0.773262619972229,
+  "excerpt": "class RunnerStop(Exception):",
+  "info": {
+   "lines": "284",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 9,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 44,
+  "modified": 1795764095.608674,
+  "path": "<corpus>/src/geobench/runner.py",
+  "score": 2.9594847555360255,
+  "segment": "lines",
+  "segment_id": 188,
+  "size": 13733,
+  "z": 2.7298450921501027
+ },
+ {
+  "cosine": 0.7728763222694397,
+  "excerpt": "def test_mcp_measures():",
+  "info": {
+   "lines": "704",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 22,
+  "kind": "code",
+  "loc": 385,
+  "loc_end": 397,
+  "modified": 1795764095.6133933,
+  "path": "<corpus>/tests/test_phase_bc.py",
+  "score": 2.8401839367983395,
+  "segment": "lines",
+  "segment_id": 105,
+  "size": 40121,
+  "z": 2.7151839367983395
+ },
+ {
+  "cosine": 0.7677308917045593,
+  "excerpt": "\u2026A \u00abrun\u00bb with no log line at all is kept and flagged\u2026",
+  "focus": 96,
+  "info": {
+   "lines": "101",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 23,
+  "kind": "code",
+  "loc": 90,
+  "loc_end": 101,
+  "modified": 1795764095.5255487,
+  "path": "<corpus>/docs/visuals/exp-a-pilot-run-flow.html",
+  "score": 2.7495390920996563,
+  "segment": "lines",
+  "segment_id": 580,
+  "size": 6101,
+  "z": 2.5198994287137335
+ },
+ {
+  "cosine": 0.7720898985862732,
+  "excerpt": "<!-- edges -->",
+  "info": {
+   "lines": "109",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 37,
+  "kind": "code",
+  "loc": 88,
+  "loc_end": 109,
+  "modified": 1795764095.5259628,
+  "path": "<corpus>/docs/visuals/phase-a-run-flow.html",
+  "score": 2.729530975348441,
+  "segment": "lines",
+  "segment_id": 575,
+  "size": 6810,
+  "z": 2.685336801524282
+ },
+ {
+  "cosine": 0.7636957168579102,
+  "excerpt": "# Dry \u00abrun\u00bb for the local Qwen arm: 2 \u00abruns\u00bb on per-\u00abrun\u00bb\u2026",
+  "focus": 4,
+  "info": {
+   "lines": "23",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 44,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 23,
+  "modified": 1795764095.5287235,
+  "path": "<corpus>/plans/dry-qwen.yaml",
+  "score": 2.4109466258122283,
+  "segment": "lines",
+  "segment_id": 555,
+  "size": 1073,
+  "z": 2.366752451988069
+ },
+ {
+  "cosine": 0.743118166923523,
+  "excerpt": "The VM has 1 GB. Before Phase C code, we check free memory with the site running. If the site process plus Caddy leaves less than 300 MB free after the OAuth co\u2026",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 6,
+  "kind": "code",
+  "loc": 623,
+  "loc_end": 636,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 2.2352918247290825,
+  "segment": "lines",
+  "segment_id": 353,
+  "size": 63565,
+  "z": 1.5857727718907537
+ },
+ {
+  "cosine": 0.7469758987426758,
+  "excerpt": "State: pending consents, codes (60 s) and tokens (300 s) live in process memory. A restart clears them. A cap of 100 live items each stops a flood from using me\u2026",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 7,
+  "kind": "code",
+  "loc": 1020,
+  "loc_end": 1047,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 2.2262911384208754,
+  "segment": "lines",
+  "segment_id": 398,
+  "size": 78676,
+  "z": 1.7321852540195661
+ },
+ {
+  "cosine": 0.7531927227973938,
+  "excerpt": "- One agent family for most runs, and one run per cell in Phase E. The intervals in the tables collapse when every run succeeds. A Wilson interval is a planned \u2026",
+  "info": {
+   "lines": "73",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 23,
+  "loc_end": 40,
+  "modified": 1795764095.5980408,
+  "path": "<corpus>/README.md",
+  "score": 2.1977720188318552,
+  "segment": "lines",
+  "segment_id": 528,
+  "size": 6515,
+  "z": 1.9681323554459322
+ },
+ {
+  "cosine": 0.7564137578010559,
+  "excerpt": "\u20263 surfaces x 6 tasks = 18 \u00abruns\u00bb. Split from phase-b.yaml\u2026",
+  "focus": 4,
+  "info": {
+   "lines": "24",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 46,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 24,
+  "modified": 1795764095.5303495,
+  "path": "<corpus>/plans/phase-b-qwen.yaml",
+  "score": 2.1345744594057643,
+  "segment": "lines",
+  "segment_id": 545,
+  "size": 1096,
+  "z": 2.090380285581605
+ }
+]

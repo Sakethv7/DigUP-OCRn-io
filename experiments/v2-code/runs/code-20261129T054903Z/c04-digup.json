@@ -1,0 +1,194 @@
+[
+ {
+  "cosine": 0.7667909860610962,
+  "excerpt": "1. **Pre-check.** The runner fetches `/robots.txt` and the home page on the run host. It expects 200 and a valid certificate with at least 14 days left. For `ai\u2026",
+  "info": {
+   "lines": "631",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 3,
+  "kind": "code",
+  "loc": 571,
+  "loc_end": 578,
+  "modified": 1795764095.6006327,
+  "path": "<corpus>/docs/logic_flow.md",
+  "score": 3.7066881601650468,
+  "segment": "lines",
+  "segment_id": 320,
+  "size": 38748,
+  "z": 2.706688160165047
+ },
+ {
+  "cosine": 0.7552210092544556,
+  "excerpt": "- **Tasks.** `tl01` needs 4 pages (list page 3 is reached directly), `tl02` 3, `tl03` 4 (both releases of the product), `tl04` 5, `tl05` 6, `tl06` 3, `tl07` 4, \u2026",
+  "info": {
+   "lines": "1374",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 4,
+  "kind": "code",
+  "loc": 1324,
+  "loc_end": 1328,
+  "modified": 1795764095.5998883,
+  "path": "<corpus>/docs/api.md",
+  "score": 3.2498051332427496,
+  "segment": "lines",
+  "segment_id": 414,
+  "size": 78676,
+  "z": 2.24980513324275
+ },
+ {
+  "cosine": 0.7647477388381958,
+  "excerpt": "r = http.post(f\"{base}/chat/completions\", json=body, timeout=remaining)",
+  "info": {
+   "lines": "715",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 16,
+  "kind": "code",
+  "loc": 254,
+  "loc_end": 285,
+  "modified": 1795764095.6015787,
+  "path": "<corpus>/src/geobench/agents.py",
+  "score": 3.229684649915467,
+  "segment": "lines",
+  "segment_id": 271,
+  "size": 35317,
+  "z": 2.626003039395098
+ },
+ {
+  "cosine": 0.751305878162384,
+  "excerpt": "```mermaid",
+  "info": {
+   "lines": "806",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 2,
+  "kind": "code",
+  "loc": 138,
+  "loc_end": 168,
+  "modified": 1795764095.6002834,
+  "path": "<corpus>/docs/architecture.md",
+  "score": 3.0952018030859785,
+  "segment": "lines",
+  "segment_id": 330,
+  "size": 63565,
+  "z": 2.095201803085979
+ },
+ {
+  "cosine": 0.7421694993972778,
+  "excerpt": "\u2026\u00abcorrect\u00bb. - Vendor adoption data beyond what visits us. \u00abWe\u00bb cannot test \u00abwhether\u00bb\u2026",
+  "focus": 1499,
+  "info": {
+   "lines": "2174",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 1,
+  "kind": "code",
+  "loc": 1497,
+  "loc_end": 1512,
+  "modified": 1795764095.5994096,
+  "path": "<corpus>/docs/adr.md",
+  "score": 2.7344183326373175,
+  "segment": "lines",
+  "segment_id": 487,
+  "size": 161605,
+  "z": 1.734418332637318
+ },
+ {
+  "cosine": 0.7546908855438232,
+  "excerpt": "def local_precheck(http: httpx.Client, cfg: dict) -> None:",
+  "info": {
+   "lines": "284",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 11,
+  "kind": "code",
+  "loc": 113,
+  "loc_end": 142,
+  "modified": 1795764095.608674,
+  "path": "<corpus>/src/geobench/runner.py",
+  "score": 2.6608306492835694,
+  "segment": "lines",
+  "segment_id": 191,
+  "size": 13733,
+  "z": 2.228871251558738
+ },
+ {
+  "cosine": 0.7566094398498535,
+  "excerpt": "<rect class=\"blue\" x=\"240\" y=\"436\" width=\"240\" height=\"36\" rx=\"4\"/><text x=\"360\" y=\"454\">Read the fact from page data</text>",
+  "info": {
+   "lines": "94",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 40,
+  "kind": "code",
+  "loc": 68,
+  "loc_end": 86,
+  "modified": 1795764095.5261743,
+  "path": "<corpus>/docs/visuals/phase-b-mcp-run-flow.html",
+  "score": 2.585198273424925,
+  "segment": "lines",
+  "segment_id": 569,
+  "size": 6625,
+  "z": 2.3046324145500776
+ },
+ {
+  "cosine": 0.7526265382766724,
+  "excerpt": "def is_correct(answer: str | None, task: Task) -> bool:",
+  "info": {
+   "lines": "233",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 9,
+  "kind": "code",
+  "loc": 47,
+  "loc_end": 73,
+  "modified": 1795764095.6074898,
+  "path": "<corpus>/src/geobench/metrics.py",
+  "score": 2.5793123157728806,
+  "segment": "lines",
+  "segment_id": 215,
+  "size": 12791,
+  "z": 2.1473529180480493
+ },
+ {
+  "cosine": 0.7522109746932983,
+  "excerpt": "\u202685 C\", state=\"\u00abanswered\u00bb\", \u00abagent\u00bb=\"claude\", variant=\"legacy\", rep=1): return {\"run\u2026",
+  "focus": 18,
+  "info": {
+   "lines": "115",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 5,
+  "kind": "code",
+  "loc": 1,
+  "loc_end": 39,
+  "modified": 1795764095.6124024,
+  "path": "<corpus>/tests/test_metrics.py",
+  "score": 2.562902261455258,
+  "segment": "lines",
+  "segment_id": 131,
+  "size": 5280,
+  "z": 2.130942863730427
+ },
+ {
+  "cosine": 0.758887767791748,
+  "excerpt": "def test_robust_local_loop_retries_an_unsupported_home_page_answer_then_navigates():",
+  "info": {
+   "lines": "238",
+   "repo": "<corpus>"
+  },
+  "keyword_rank": 47,
+  "kind": "code",
+  "loc": 105,
+  "loc_end": 131,
+  "modified": 1795764095.611089,
+  "path": "<corpus>/tests/test_agents.py",
+  "score": 2.547321270547766,
+  "segment": "lines",
+  "segment_id": 157,
+  "size": 12193,
+  "z": 2.3946005608835237
+ }
+]

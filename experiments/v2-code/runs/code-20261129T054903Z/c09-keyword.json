@@ -1,0 +1,62 @@
+[
+ {
+  "rank": 1,
+  "path": "docs/architecture.md",
+  "start_line": 1,
+  "end_line": 41
+ },
+ {
+  "rank": 2,
+  "path": "README.md",
+  "start_line": 1,
+  "end_line": 9
+ },
+ {
+  "rank": 3,
+  "path": "docs/adr.md",
+  "start_line": 1379,
+  "end_line": 1413
+ },
+ {
+  "rank": 4,
+  "path": "docs/architecture.md",
+  "start_line": 359,
+  "end_line": 364
+ },
+ {
+  "rank": 5,
+  "path": "deploy/README.md",
+  "start_line": 1,
+  "end_line": 15
+ },
+ {
+  "rank": 6,
+  "path": "tests/test_agents.py",
+  "start_line": 209,
+  "end_line": 234
+ },
+ {
+  "rank": 7,
+  "path": "tests/test_phase_bc.py",
+  "start_line": 155,
+  "end_line": 175
+ },
+ {
+  "rank": 8,
+  "path": "docs/architecture.md",
+  "start_line": 62,
+  "end_line": 81
+ },
+ {
+  "rank": 9,
+  "path": "tests/test_phase_bc.py",
+  "start_line": 455,
+  "end_line": 496
+ },
+ {
+  "rank": 10,
+  "path": "tests/interop/their_sign.mjs",
+  "start_line": 1,
+  "end_line": 19
+ }
+]

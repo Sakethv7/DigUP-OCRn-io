@@ -1,0 +1,62 @@
+[
+ {
+  "rank": 1,
+  "path": "docs/adr.md",
+  "start_line": 1497,
+  "end_line": 1512
+ },
+ {
+  "rank": 2,
+  "path": "src/geobench/identity.py",
+  "start_line": 1,
+  "end_line": 27
+ },
+ {
+  "rank": 3,
+  "path": "docs/adr.md",
+  "start_line": 1488,
+  "end_line": 1495
+ },
+ {
+  "rank": 4,
+  "path": "docs/adr.md",
+  "start_line": 1627,
+  "end_line": 1645
+ },
+ {
+  "rank": 5,
+  "path": "docs/architecture.md",
+  "start_line": 569,
+  "end_line": 602
+ },
+ {
+  "rank": 6,
+  "path": "docs/adr.md",
+  "start_line": 1798,
+  "end_line": 1840
+ },
+ {
+  "rank": 7,
+  "path": "docs/architecture.md",
+  "start_line": 604,
+  "end_line": 621
+ },
+ {
+  "rank": 8,
+  "path": "docs/adr.md",
+  "start_line": 1745,
+  "end_line": 1780
+ },
+ {
+  "rank": 9,
+  "path": "docs/adr.md",
+  "start_line": 1182,
+  "end_line": 1200
+ },
+ {
+  "rank": 10,
+  "path": "docs/adr.md",
+  "start_line": 1438,
+  "end_line": 1486
+ }
+]
